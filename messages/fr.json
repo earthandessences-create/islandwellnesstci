@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "products": "Soins",
+    "book": "Réserver",
+    "about": "À Propos",
+    "contact": "Contact",
+    "partner": "Rejoignez-nous"
+  },
+  "hero": {
+    "tagline": "Votre Île. Votre Bien-être. Sur Demande.",
+    "subtitle": "Découvrez des expériences premium de yoga, spa, sports nautiques et bien-être dans les magnifiques îles Turques et Caïques.",
+    "ctaBook": "Réserver un Service",
+    "ctaExplore": "Explorer les Services"
+  },
+  "featured": {
+    "title": "Partenaires Bien-être Sélectionnés",
+    "subtitle": "Des expériences luxueuses soigneusement sélectionnées auprès des meilleurs prestataires de bien-être des Turques et Caïques",
+    "bookNow": "Réserver",
+    "learnMore": "En Savoir Plus"
+  },
+  "categories": {
+    "title": "Que Recherchez-Vous?",
+    "subtitle": "Du yoga au lever du soleil aux massages au coucher du soleil — nous couvrons tous vos besoins",
+    "yoga": "Yoga et Fitness",
+    "spa": "Spa et Massage",
+    "water": "Sports Nautiques",
+    "skincare": "Soins de la Peau",
+    "nanny": "Garde d'enfants",
+    "consultation": "Consultation Bien-être"
+  },
+  "howItWorks": {
+    "title": "Comment Ça Marche",
+    "subtitle": "Réserver votre expérience de bien-être parfaite est simple",
+    "step1Title": "Parcourir les Services",
+    "step1Desc": "Explorez notre sélection soignée d'expériences premium de bien-être, yoga, spa et sports nautiques.",
+    "step2Title": "Réservez Instantanément",
+    "step2Desc": "Sélectionnez votre horaire, prestataire et service préférés. Réservation sécurisée en quelques minutes.",
+    "step3Title": "Profitez et Détendez-vous",
+    "step3Desc": "Votre prestataire de bien-être vient à vous, ou retrouvez-le sur place. Le bonheur insulaire vous attend."
+  },
+  "testimonials": {
+    "title": "Ce Que Disent Nos Hôtes",
+    "subtitle": "Des expériences réelles de voyageurs qui ont trouvé leur bien-être insulaire"
+  },
+  "newsletter": {
+    "title": "Restez dans l'Ambiance Insulaire",
+    "subtitle": "Recevez des offres exclusives de bien-être, des annonces de nouveaux services et des conseils TCI dans votre boîte de réception.",
+    "placeholder": "Votre adresse email",
+    "cta": "S'abonner",
+    "privacy": "Nous respectons votre vie privée. Désabonnez-vous à tout moment."
+  },
+  "services": {
+    "title": "Marché du Bien-être",
+    "subtitle": "Services premium des meilleurs prestataires de bien-être des Turques et Caïques",
+    "searchPlaceholder": "Rechercher des services...",
+    "filterAll": "Tous les Services",
+    "filterYoga": "Yoga et Fitness",
+    "filterSpa": "Spa et Bien-être",
+    "filterWater": "Sports Nautiques",
+    "filterSkincare": "Soins de la Peau",
+    "filterNanny": "Garde d'enfants",
+    "sortBy": "Trier par",
+    "sortPopular": "Plus Populaire",
+    "sortPrice": "Prix",
+    "sortRating": "Note",
+    "bookNow": "Réserver",
+    "perSession": "par séance",
+    "perHour": "par heure",
+    "from": "À partir de"
+  },
+  "book": {
+    "title": "Réserver un Service",
+    "subtitle": "Choisissez votre service préféré et sélectionnez un horaire qui vous convient",
+    "selectService": "Sélectionner un Service",
+    "selectProvider": "Sélectionner un Prestataire",
+    "confirmationTitle": "Votre réservation est confirmée!",
+    "confirmationDesc": "Vous recevrez un email et un SMS de confirmation avec tous les détails. Nous avons hâte de vous servir.",
+    "wayfarerYoga": "Wayfarer Yoga TC",
+    "ylWellness": "YL Wellness on Call",
+    "surfside": "Surfside Sports Nautiques"
+  },
+  "about": {
+    "title": "Notre Histoire",
+    "subtitle": "Apporter le bien-être de classe mondiale au paradis",
+    "story1": "Island Wellness TCI est née d'une croyance simple : que la plus belle île du monde mérite les plus belles expériences de bien-être.",
+    "story2": "Nous connectons les voyageurs exigeants et les locaux avec les meilleurs prestataires de bien-être de TCI — du yoga au lever du soleil sur la plage aux massages en villa, des aventures de paddle aux rituels de soins artisanaux.",
+    "story3": "Notre mission est de rendre le bien-être de luxe effortless, accessible et inoubliable pour tous ceux qui posent le pied sur nos îles bien-aimées.",
+    "missionTitle": "Notre Mission",
+    "missionDesc": "Élever l'expérience de bien-être aux Turques et Caïques en connectant visiteurs et résidents avec des services de santé et de bien-être exceptionnels inspirés de l'île.",
+    "valuesTitle": "Nos Valeurs",
+    "value1": "Authenticité",
+    "value1Desc": "Chaque expérience est véritablement ancrée dans la culture et la tradition insulaire.",
+    "value2": "Excellence",
+    "value2Desc": "Nous ne nous associons qu'avec des prestataires qui répondent à nos standards de luxe.",
+    "value3": "Accessibilité",
+    "value3Desc": "Le bien-être de classe mondiale doit être accessible à tous sur notre île.",
+    "value4": "Durabilité",
+    "value4Desc": "Nous prenons soin de notre île aussi profondément que de nos hôtes."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous serions ravis d'avoir de vos nouvelles",
+    "whatsapp": "Discuter sur WhatsApp",
+    "whatsappDesc": "Obtenez des réponses instantanées de notre équipe",
+    "faqTitle": "Questions Fréquentes",
+    "faq1Q": "Comment réserver un service?",
+    "faq1A": "Parcourez simplement nos services, cliquez sur 'Réserver' et sélectionnez votre date et heure préférées.",
+    "faq2Q": "Les services peuvent-ils venir à ma villa ou mon hôtel?",
+    "faq2A": "Oui! Beaucoup de nos prestataires offrent des services en villa et sur site. Vérifiez les détails de chaque prestataire ou contactez-nous.",
+    "faq3Q": "Quelle est votre politique d'annulation?",
+    "faq3A": "Les annulations effectuées 24h+ à l'avance bénéficient d'un remboursement complet. Dans les 24h, des frais de 50% peuvent s'appliquer.",
+    "faq4Q": "Couvrez-vous toutes les Turques et Caïques?",
+    "faq4A": "Nous servons principalement Providenciales (Provo), Grace Bay et les environs. Contactez-nous pour les autres îles.",
+    "faq5Q": "Comment devenir prestataire de bien-être?",
+    "faq5A": "Visitez notre page Rejoignez-nous et soumettez votre candidature. Nous examinons toutes les candidatures dans les 48 heures."
+  },
+  "partner": {
+    "title": "Rejoignez-nous",
+    "subtitle": "Inscrivez votre entreprise de bien-être et atteignez des milliers de voyageurs premium",
+    "benefitsTitle": "Ce Que Vous Obtenez — Gratuitement",
+    "benefit1": "Système de Réservation en Ligne",
+    "benefit1Desc": "Calendrier de réservation automatisé 24/7 intégré à votre planning",
+    "benefit2": "Chatbot IA",
+    "benefit2Desc": "Chatbot intelligent gère les demandes, qualifie les prospects et réserve automatiquement",
+    "benefit3": "IA Vocale",
+    "benefit3Desc": "Assistant téléphonique IA ne manque jamais un appel ou une opportunité de réservation",
+    "benefit4": "CRM et Automatisation",
+    "benefit4Desc": "Gestion complète des relations clients avec suivis et rappels automatisés",
+    "benefit5": "Exposition Premium",
+    "benefit5Desc": "Placement en vedette devant des milliers de voyageurs aisés chaque mois",
+    "benefit6": "Paiements Intégrés",
+    "benefit6Desc": "Traitement de paiements sécurisé Stripe intégré directement dans votre flux de réservation",
+    "applyTitle": "Postuler",
+    "applySubtitle": "Remplissez le formulaire ci-dessous et nous vous contacterons dans les 48 heures",
+    "ctaApply": "Postuler Maintenant"
+  },
+  "products": {
+    "title": "WestIndies Skincraft",
+    "subtitle": "Soins de luxe artisanaux inspirés des îles",
+    "tagline": "Pur. Naturel. Fait à l'Île.",
+    "description": "Chaque produit WestIndies Skincraft est fabriqué artisanalement avec amour à l'aide d'ingrédients naturels des Caraïbes.",
+    "buyNow": "Acheter Maintenant",
+    "addToCart": "Ajouter au Panier",
+    "naturalIngredients": "Ingrédients Naturels",
+    "handcrafted": "Artisanal",
+    "islandMade": "Fait à l'Île"
+  },
+  "footer": {
+    "tagline": "Votre Île. Votre Bien-être. Sur Demande.",
+    "quickLinks": "Liens Rapides",
+    "services": "Services",
+    "legal": "Légal",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation",
+    "copyright": "© 2024 Island Wellness TCI. Tous droits réservés.",
+    "madeWith": "Fait avec amour aux Turques et Caïques"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "back": "Retour",
+    "learnMore": "En Savoir Plus",
+    "viewAll": "Voir Tout",
+    "close": "Fermer",
+    "menu": "Menu",
+    "language": "Langue"
+  }
+}

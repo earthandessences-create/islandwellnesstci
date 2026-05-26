@@ -1,0 +1,92 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        teal: {
+          DEFAULT: '#1B5E75',
+          50: '#E8F4F8',
+          100: '#C5E4EE',
+          200: '#8CBFD5',
+          300: '#4E9AB9',
+          400: '#2A7A96',
+          500: '#1B5E75',
+          600: '#154D61',
+          700: '#103C4C',
+          800: '#0A2A37',
+          900: '#051923',
+        },
+        gold: {
+          DEFAULT: '#D4A574',
+          50: '#FDF8F3',
+          100: '#F8EBD9',
+          200: '#EDD4B0',
+          300: '#E2BD87',
+          400: '#D4A574',
+          500: '#C68D59',
+          600: '#A87344',
+          700: '#865A33',
+          800: '#634224',
+          900: '#412B17',
+        },
+        coral: {
+          DEFAULT: '#E8A8A0',
+          50: '#FDF6F5',
+          100: '#FAE8E6',
+          200: '#F3CECA',
+          300: '#EDB8B2',
+          400: '#E8A8A0',
+          500: '#DD8B82',
+          600: '#CE6D63',
+          700: '#B54F46',
+          800: '#8C3D36',
+          900: '#632B26',
+        },
+        cream: '#F9F7F4',
+        charcoal: '#2C3E50',
+        emerald: {
+          DEFAULT: '#2E7D6E',
+          50: '#E9F5F3',
+          100: '#C8E8E3',
+          200: '#90D0C6',
+          300: '#57B8A8',
+          400: '#3A9E8E',
+          500: '#2E7D6E',
+          600: '#256659',
+          700: '#1C4F44',
+          800: '#13382F',
+          900: '#0A211C',
+        },
+      },
+      fontFamily: {
+        playfair: ['Playfair Display', 'Georgia', 'serif'],
+        inter: ['Inter', 'system-ui', 'sans-serif'],
+        cormorant: ['Cormorant Garamond', 'Georgia', 'serif'],
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'hero-gradient': 'linear-gradient(135deg, rgba(27,94,117,0.85) 0%, rgba(46,125,110,0.6) 100%)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.6s ease-out',
+        'slide-up': 'slideUp 0.6s ease-out',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};

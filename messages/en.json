@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "products": "Skincare",
+    "book": "Book Now",
+    "about": "About",
+    "contact": "Contact",
+    "partner": "Partner With Us"
+  },
+  "hero": {
+    "tagline": "Your Island. Your Wellness. On Demand.",
+    "subtitle": "Discover premium yoga, spa, water sports, and wellness experiences in the beautiful Turks & Caicos Islands.",
+    "ctaBook": "Book a Service",
+    "ctaExplore": "Explore Services"
+  },
+  "featured": {
+    "title": "Featured Wellness Partners",
+    "subtitle": "Handpicked luxury experiences from Turks & Caicos' finest wellness providers",
+    "bookNow": "Book Now",
+    "learnMore": "Learn More"
+  },
+  "categories": {
+    "title": "What Are You Looking For?",
+    "subtitle": "From sunrise yoga to sunset massages — we have your wellness needs covered",
+    "yoga": "Yoga & Fitness",
+    "spa": "Spa & Massage",
+    "water": "Water Sports",
+    "skincare": "Skincare",
+    "nanny": "Nanny & Childcare",
+    "consultation": "Wellness Consultation"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Booking your perfect wellness experience is simple",
+    "step1Title": "Browse Services",
+    "step1Desc": "Explore our curated selection of premium wellness, yoga, spa, and water sport experiences.",
+    "step2Title": "Book Instantly",
+    "step2Desc": "Select your preferred time, provider, and service. Secure booking in minutes.",
+    "step3Title": "Enjoy & Unwind",
+    "step3Desc": "Your wellness provider comes to you, or meet at the venue. Pure island bliss awaits."
+  },
+  "testimonials": {
+    "title": "What Our Guests Say",
+    "subtitle": "Real experiences from travelers who found their island wellness"
+  },
+  "newsletter": {
+    "title": "Stay in the Island Groove",
+    "subtitle": "Get exclusive wellness deals, new service announcements, and insider TCI tips delivered to your inbox.",
+    "placeholder": "Your email address",
+    "cta": "Subscribe",
+    "privacy": "We respect your privacy. Unsubscribe anytime."
+  },
+  "services": {
+    "title": "Wellness Marketplace",
+    "subtitle": "Premium services from Turks & Caicos' finest wellness providers",
+    "searchPlaceholder": "Search services...",
+    "filterAll": "All Services",
+    "filterYoga": "Yoga & Fitness",
+    "filterSpa": "Spa & Wellness",
+    "filterWater": "Water Sports",
+    "filterSkincare": "Skincare",
+    "filterNanny": "Nanny",
+    "sortBy": "Sort by",
+    "sortPopular": "Most Popular",
+    "sortPrice": "Price",
+    "sortRating": "Rating",
+    "bookNow": "Book Now",
+    "perSession": "per session",
+    "perHour": "per hour",
+    "from": "From"
+  },
+  "book": {
+    "title": "Book a Service",
+    "subtitle": "Choose your preferred service and select a time that works for you",
+    "selectService": "Select a Service",
+    "selectProvider": "Select Provider",
+    "confirmationTitle": "Your booking is confirmed!",
+    "confirmationDesc": "You'll receive a confirmation email and SMS with all the details. We look forward to serving you.",
+    "wayfarerYoga": "Wayfarer Yoga TC",
+    "ylWellness": "YL Wellness on Call",
+    "surfside": "Surfside Water Sports"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "Bringing world-class wellness to paradise",
+    "story1": "Island Wellness TCI was born from a simple belief: that the most beautiful island in the world deserves the most beautiful wellness experiences.",
+    "story2": "We connect discerning travelers and locals with TCI's finest wellness providers — from sunrise yoga on the beach to in-villa massage therapy, from paddle boarding adventures to handcrafted skincare rituals.",
+    "story3": "Our mission is to make luxury wellness effortless, accessible, and unforgettable for everyone who sets foot on our beloved islands.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "To elevate the wellness experience in Turks & Caicos by connecting visitors and residents with exceptional, island-inspired health and wellness services.",
+    "valuesTitle": "Our Values",
+    "value1": "Authenticity",
+    "value1Desc": "Every experience is genuinely rooted in island culture and tradition.",
+    "value2": "Excellence",
+    "value2Desc": "We partner only with providers who meet our luxury standards.",
+    "value3": "Accessibility",
+    "value3Desc": "World-class wellness should be available to everyone on our island.",
+    "value4": "Sustainability",
+    "value4Desc": "We care for our island as deeply as we care for our guests."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We'd love to hear from you",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappDesc": "Get instant answers from our team",
+    "faqTitle": "Frequently Asked Questions",
+    "faq1Q": "How do I book a service?",
+    "faq1A": "Simply browse our services, click 'Book Now', and select your preferred date and time using our easy booking calendar.",
+    "faq2Q": "Can services come to my villa or hotel?",
+    "faq2A": "Yes! Many of our providers offer in-villa and on-location services. Check each provider's details or contact us to arrange.",
+    "faq3Q": "What is your cancellation policy?",
+    "faq3A": "Cancellations made 24+ hours in advance receive a full refund. Within 24 hours, a 50% fee may apply. Please review individual provider policies.",
+    "faq4Q": "Do you serve all of Turks & Caicos?",
+    "faq4A": "We primarily serve Providenciales (Provo), Grace Bay, and surrounding areas. Contact us for services in other TCI islands.",
+    "faq5Q": "How do I become a listed wellness provider?",
+    "faq5A": "Visit our Partner With Us page and submit your application. We review all applications within 48 hours."
+  },
+  "partner": {
+    "title": "Partner With Us",
+    "subtitle": "List your wellness business and reach thousands of premium travelers",
+    "benefitsTitle": "What You Get — For Free",
+    "benefit1": "Online Booking System",
+    "benefit1Desc": "24/7 automated booking calendar integrated with your schedule",
+    "benefit2": "AI Chatbot",
+    "benefit2Desc": "Intelligent chatbot handles inquiries, qualifies leads, and books appointments automatically",
+    "benefit3": "Voice AI",
+    "benefit3Desc": "AI-powered phone assistant never misses a call or booking opportunity",
+    "benefit4": "CRM & Automation",
+    "benefit4Desc": "Full customer relationship management with automated follow-ups and reminders",
+    "benefit5": "Premium Exposure",
+    "benefit5Desc": "Featured placement in front of thousands of high-net-worth travelers monthly",
+    "benefit6": "Payments Integrated",
+    "benefit6Desc": "Secure Stripe-powered payment processing built right into your booking flow",
+    "applyTitle": "Apply to Join",
+    "applySubtitle": "Fill out the form below and we'll be in touch within 48 hours",
+    "ctaApply": "Apply to Join"
+  },
+  "products": {
+    "title": "WestIndies Skincraft",
+    "subtitle": "Handcrafted luxury skincare inspired by the islands",
+    "tagline": "Pure. Natural. Island-Made.",
+    "description": "Each WestIndies Skincraft product is handcrafted with love using natural Caribbean ingredients. From coconut body butters to sea salt scrubs, our skincare line captures the essence of island living.",
+    "buyNow": "Buy Now",
+    "addToCart": "Add to Cart",
+    "naturalIngredients": "Natural Ingredients",
+    "handcrafted": "Handcrafted",
+    "islandMade": "Island-Made"
+  },
+  "footer": {
+    "tagline": "Your Island. Your Wellness. On Demand.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 Island Wellness TCI. All rights reserved.",
+    "madeWith": "Made with love in Turks & Caicos"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "close": "Close",
+    "menu": "Menu",
+    "language": "Language"
+  }
+}

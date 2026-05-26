@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "products": "Productos",
+    "book": "Reservar",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "partner": "Únete a Nosotros"
+  },
+  "hero": {
+    "tagline": "Tu Isla. Tu Bienestar. A Demanda.",
+    "subtitle": "Descubre experiencias premium de yoga, spa, deportes acuáticos y bienestar en las hermosas Islas Turcas y Caicos.",
+    "ctaBook": "Reservar Servicio",
+    "ctaExplore": "Explorar Servicios"
+  },
+  "featured": {
+    "title": "Socios de Bienestar Destacados",
+    "subtitle": "Experiencias de lujo cuidadosamente seleccionadas de los mejores proveedores de bienestar de Turcas y Caicos",
+    "bookNow": "Reservar",
+    "learnMore": "Más Información"
+  },
+  "categories": {
+    "title": "¿Qué Estás Buscando?",
+    "subtitle": "Desde yoga al amanecer hasta masajes al atardecer — tenemos todo lo que necesitas",
+    "yoga": "Yoga y Fitness",
+    "spa": "Spa y Masajes",
+    "water": "Deportes Acuáticos",
+    "skincare": "Cuidado de la Piel",
+    "nanny": "Niñera y Cuidado Infantil",
+    "consultation": "Consulta de Bienestar"
+  },
+  "howItWorks": {
+    "title": "Cómo Funciona",
+    "subtitle": "Reservar tu experiencia de bienestar perfecta es muy simple",
+    "step1Title": "Explorar Servicios",
+    "step1Desc": "Descubre nuestra selección curada de experiencias premium de bienestar, yoga, spa y deportes acuáticos.",
+    "step2Title": "Reserva al Instante",
+    "step2Desc": "Elige tu horario, proveedor y servicio preferido. Reserva segura en minutos.",
+    "step3Title": "Disfruta y Relájate",
+    "step3Desc": "Tu proveedor de bienestar viene a ti, o encuéntrate en el lugar. Te espera la pura felicidad isleña."
+  },
+  "testimonials": {
+    "title": "Lo Que Dicen Nuestros Huéspedes",
+    "subtitle": "Experiencias reales de viajeros que encontraron su bienestar en la isla"
+  },
+  "newsletter": {
+    "title": "Mantente al Ritmo de la Isla",
+    "subtitle": "Recibe ofertas exclusivas de bienestar, anuncios de nuevos servicios y consejos internos de TCI en tu bandeja de entrada.",
+    "placeholder": "Tu correo electrónico",
+    "cta": "Suscribirse",
+    "privacy": "Respetamos tu privacidad. Cancela la suscripción en cualquier momento."
+  },
+  "services": {
+    "title": "Mercado de Bienestar",
+    "subtitle": "Servicios premium de los mejores proveedores de bienestar de Turcas y Caicos",
+    "searchPlaceholder": "Buscar servicios...",
+    "filterAll": "Todos los Servicios",
+    "filterYoga": "Yoga y Fitness",
+    "filterSpa": "Spa y Bienestar",
+    "filterWater": "Deportes Acuáticos",
+    "filterSkincare": "Cuidado de la Piel",
+    "filterNanny": "Niñera",
+    "sortBy": "Ordenar por",
+    "sortPopular": "Más Popular",
+    "sortPrice": "Precio",
+    "sortRating": "Calificación",
+    "bookNow": "Reservar",
+    "perSession": "por sesión",
+    "perHour": "por hora",
+    "from": "Desde"
+  },
+  "book": {
+    "title": "Reservar un Servicio",
+    "subtitle": "Elige tu servicio preferido y selecciona un horario que te convenga",
+    "selectService": "Seleccionar Servicio",
+    "selectProvider": "Seleccionar Proveedor",
+    "confirmationTitle": "¡Tu reserva está confirmada!",
+    "confirmationDesc": "Recibirás un correo electrónico y SMS de confirmación con todos los detalles. Esperamos servirte.",
+    "wayfarerYoga": "Wayfarer Yoga TC",
+    "ylWellness": "YL Wellness on Call",
+    "surfside": "Surfside Deportes Acuáticos"
+  },
+  "about": {
+    "title": "Nuestra Historia",
+    "subtitle": "Llevando el bienestar de clase mundial al paraíso",
+    "story1": "Island Wellness TCI nació de una creencia simple: que la isla más hermosa del mundo merece las experiencias de bienestar más hermosas.",
+    "story2": "Conectamos a viajeros exigentes y locales con los mejores proveedores de bienestar de TCI — desde yoga al amanecer en la playa hasta masajes en la villa, desde aventuras de paddle boarding hasta rituales de cuidado de la piel artesanal.",
+    "story3": "Nuestra misión es hacer que el bienestar de lujo sea fácil, accesible e inolvidable para todos los que pisen nuestras amadas islas.",
+    "missionTitle": "Nuestra Misión",
+    "missionDesc": "Elevar la experiencia de bienestar en Turcas y Caicos conectando a visitantes y residentes con servicios de salud y bienestar excepcionales inspirados en la isla.",
+    "valuesTitle": "Nuestros Valores",
+    "value1": "Autenticidad",
+    "value1Desc": "Cada experiencia está genuinamente arraigada en la cultura y tradición isleña.",
+    "value2": "Excelencia",
+    "value2Desc": "Solo nos asociamos con proveedores que cumplen nuestros estándares de lujo.",
+    "value3": "Accesibilidad",
+    "value3Desc": "El bienestar de clase mundial debe estar disponible para todos en nuestra isla.",
+    "value4": "Sostenibilidad",
+    "value4Desc": "Cuidamos nuestra isla tan profundamente como cuidamos a nuestros huéspedes."
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Nos encantaría saber de ti",
+    "whatsapp": "Chatear en WhatsApp",
+    "whatsappDesc": "Obtén respuestas instantáneas de nuestro equipo",
+    "faqTitle": "Preguntas Frecuentes",
+    "faq1Q": "¿Cómo reservo un servicio?",
+    "faq1A": "Simplemente navega por nuestros servicios, haz clic en 'Reservar' y selecciona tu fecha y hora preferidas usando nuestro calendario de reservas fácil.",
+    "faq2Q": "¿Pueden los servicios venir a mi villa u hotel?",
+    "faq2A": "¡Sí! Muchos de nuestros proveedores ofrecen servicios en villa y en ubicación. Consulta los detalles de cada proveedor o contáctanos para coordinar.",
+    "faq3Q": "¿Cuál es su política de cancelación?",
+    "faq3A": "Las cancelaciones realizadas con 24+ horas de anticipación reciben un reembolso completo. Dentro de las 24 horas, puede aplicarse una tarifa del 50%.",
+    "faq4Q": "¿Atienden a todas las Islas Turcas y Caicos?",
+    "faq4A": "Principalmente servimos a Providenciales (Provo), Grace Bay y áreas circundantes. Contáctanos para servicios en otras islas de TCI.",
+    "faq5Q": "¿Cómo me convierto en proveedor de bienestar?",
+    "faq5A": "Visita nuestra página Únete a Nosotros y envía tu solicitud. Revisamos todas las solicitudes dentro de las 48 horas."
+  },
+  "partner": {
+    "title": "Únete a Nosotros",
+    "subtitle": "Lista tu negocio de bienestar y llega a miles de viajeros premium",
+    "benefitsTitle": "Lo Que Obtienes — Gratis",
+    "benefit1": "Sistema de Reservas en Línea",
+    "benefit1Desc": "Calendario de reservas automatizado 24/7 integrado con tu horario",
+    "benefit2": "Chatbot de IA",
+    "benefit2Desc": "Chatbot inteligente maneja consultas, califica leads y reserva citas automáticamente",
+    "benefit3": "IA de Voz",
+    "benefit3Desc": "Asistente telefónico con IA nunca pierde una llamada u oportunidad de reserva",
+    "benefit4": "CRM y Automatización",
+    "benefit4Desc": "Gestión completa de relaciones con clientes con seguimientos y recordatorios automatizados",
+    "benefit5": "Exposición Premium",
+    "benefit5Desc": "Posicionamiento destacado frente a miles de viajeros de alto poder adquisitivo mensualmente",
+    "benefit6": "Pagos Integrados",
+    "benefit6Desc": "Procesamiento de pagos seguro con Stripe integrado directamente en tu flujo de reservas",
+    "applyTitle": "Solicitar Unirse",
+    "applySubtitle": "Completa el formulario a continuación y nos comunicaremos dentro de las 48 horas",
+    "ctaApply": "Solicitar Unirse"
+  },
+  "products": {
+    "title": "WestIndies Skincraft",
+    "subtitle": "Cuidado de la piel de lujo artesanal inspirado en las islas",
+    "tagline": "Puro. Natural. Hecho en la Isla.",
+    "description": "Cada producto WestIndies Skincraft está elaborado artesanalmente con amor usando ingredientes naturales del Caribe.",
+    "buyNow": "Comprar Ahora",
+    "addToCart": "Agregar al Carrito",
+    "naturalIngredients": "Ingredientes Naturales",
+    "handcrafted": "Artesanal",
+    "islandMade": "Hecho en la Isla"
+  },
+  "footer": {
+    "tagline": "Tu Isla. Tu Bienestar. A Demanda.",
+    "quickLinks": "Enlaces Rápidos",
+    "services": "Servicios",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "copyright": "© 2024 Island Wellness TCI. Todos los derechos reservados.",
+    "madeWith": "Hecho con amor en Turcas y Caicos"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "back": "Atrás",
+    "learnMore": "Más Información",
+    "viewAll": "Ver Todo",
+    "close": "Cerrar",
+    "menu": "Menú",
+    "language": "Idioma"
+  }
+}
